@@ -1,0 +1,97 @@
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: url('https://media.istockphoto.com/id/1560833158/photo/game-controller-with-purple-lit-keyboard-amidst-various-wireless-devices.jpg?s=612x612&w=0&k=20&c=eOYotPVhXSiFkrSLHsDjpUENG3ev7bnbt-iK6RS6KAM=') no-repeat center center fixed;
+  background-size: contain;
+  background-color: #180c28; /* fallback for empty space */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #e5e1f7;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+/*Image from iStock
+
+/* Overlay effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(26, 11, 46, 0.9); /* Dark purple overlay */
+  z-index: -1;
+}
+
+/* Header and Footer */
+header, footer {
+  background-color: rgba(108, 22, 213, 0.85);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 1.2rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+}
+
+/* Main container */
+.container {
+  flex: 1;
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: rgba(113, 4, 237, 0.9);
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(155, 89, 182, 0.4);
+}
+
+/* Welcome message */
+#welcomeMessage {
+  font-size: 2rem;
+  color: #6c7bff;
+  margin-bottom: 1rem;
+}
+
+
+/* User details */
+#userDetails p {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+/* Button style */
+.btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 12px 24px;
+  background-color: #a66cff;
+  color: #1a0b2e;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #944ee6;
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    margin: 1.5rem 1rem;
+    padding: 1.5rem;
+  }
+
+  #welcomeMessage {
+    font-size: 1.6rem;
+  }
+}

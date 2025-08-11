@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ===== Meta Tags for Responsive Design ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <!-- Page Title -->
+  <title>GameVerse</title>
+  
+  <!-- ===== Bootstrap CSS ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ===== Internal Styles ===== -->
+  <style>
+    /* Hero section background image */
+    .hero {
+      background-image: url('https://levvvel.com/wp-content/uploads/moba-statistics.jpg'); /*image from levvvel*/
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh; /* Full viewport height */
+    }
+
+    /* Partner logos */
+    .partners img {
+      max-height: 80px;
+      object-fit: contain;
+      transition: transform 0.3s ease; /* Smooth hover animation */
+    }
+
+    /* Slight zoom on hover */
+    .partners img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+    
+  <!-- ===== HEADER / NAVBAR ===== -->
+  <header class="bg-dark text-white py-3 px-4 d-flex justify-content-between align-items-center">
+    <!-- Logo / Brand -->
+    <div class="fs-4 fw-bold">🎮 GameVerse</div>
+    
+    <!-- Navigation Links -->
+    <nav>
+      <a href="index.html" class="text-white me-3">Home</a>
+      <a href="info.html" class="text-white me-3">Info</a>
+      <a href="signup.html" class="btn btn-outline-danger">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero d-flex align-items-center justify-content-center text-center text-white">
+    <div class="container bg-dark bg-opacity-50 p-5 rounded hero-content-box">
+      <h1 class="display-4">Welcome to GameVerse</h1>
+      <p class="lead">Level up your connections. Join tournaments, clans, and events!</p>
+      <a href="signup.html" class="btn btn-danger btn-lg mt-3">Game On</a>
+    </div>
+  </section>
+
+  <!-- ===== TOURNAMENT COUNTDOWN SECTION ===== -->
+  <section class="bg-dark text-white text-center py-5">
+    <div class="container">
+      <h2 class="mb-4">🕒 Countdown to Next Tournament</h2>
+      <div id="countdown">Loading...</div>
+      
+      <!-- Progress bar showing time progress -->
+      <div class="progress mt-3">
+        <div id="progress-bar" class="progress-bar bg-danger" role="progressbar" style="width: 0%;"></div>
+      </div>
+      
+      <p class="mt-3">Don’t miss the action – prepare your squad!</p>
+      
+      <!-- Tournament Details -->
+      <div class="mt-4">
+        <h5 class="text-warning">🎯 Tournament Details:</h5>
+        <p><strong>Date:</strong> 30 August 2025, 6:00 PM (SGT)</p>
+        <p><strong>Location:</strong>  1 Raffles Boulevard Singapore 039593 (Suntec Convention center)</p>
+        <p><strong>Prize Pool:</strong> 💰 SGD 10,000 + Exclusive In-Game Rewards 🏆</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES SECTION ===== -->
+  <section class="features text-center py-5">
+    <div class="container">
+      <h2 class="mb-4">Why Join GameVerse?</h2>
+      <div class="row g-4">
+        
+        <!-- Feature 1 -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-dark text-white h-100 w-100">
+            <div class="card-body d-flex flex-column justify-content-center">
+              <h3 class="card-title">🌐 Global Tournaments</h3>
+              <p class="card-text">Compete with players around the world in weekly events.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-dark text-white h-100 w-100">
+            <div class="card-body d-flex flex-column justify-content-center">
+              <h3 class="card-title">👥 Team Builder</h3>
+              <p class="card-text">Create or join clans based on your favorite games.</p>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-dark text-white h-100 w-100">
+            <div class="card-body d-flex flex-column justify-content-center">
+              <h3 class="card-title">💬 Gamer Chat</h3>
+              <p class="card-text">Chat rooms and private messages to stay connected.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS CAROUSEL ===== -->
+  <section class="testimonials bg-secondary bg-opacity-10 py-5 text-center">
+    <div class="container">
+      <h2>What Gamers Say</h2>
+      <div class="carousel slide mt-4" id="testimonialCarousel" data-bs-ride="carousel">
+        
+        <div class="carousel-inner">
+          <!-- Testimonial 1 -->
+          <div class="carousel-item active">
+            <blockquote class="blockquote fs-5">"GameVerse helped me find my dream team for Valorant!" – AlexYx</blockquote>
+          </div>
+          <!-- Testimonial 2 -->
+          <div class="carousel-item">
+            <blockquote class="blockquote fs-5">"The weekly gaming tournaments are fun and fair!" – NinjaNoob</blockquote>
+          </div>
+          <!-- Testimonial 3 -->
+          <div class="carousel-item">
+            <blockquote class="blockquote fs-5">"It's like Discord meets a pro gaming league." – Snipez_99</blockquote>
+          </div>
+        </div>
+
+        <!-- Carousel controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARTNERS SECTION ===== -->
+  <section class="partners py-5 text-center bg-dark text-white">
+    <div class="container">
+      <h2 class="mb-4">🤝 Brought to you by :</h2>
+      <div class="row justify-content-center align-items-center g-4">
+        
+        <!-- Partner 1 -->
+        <div class="col-6 col-md-3">
+          <a href="https://elitedias.com" target="_blank">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-xFGl957KtZHp-YyxVrxYjJOPm33QIw5QLg&s" alt="EliteDias Logo" class="img-fluid">
+          </a> <!-- Image from EliteDias -->
+        </div>
+
+        <!-- Partner 2 -->
+        <div class="col-6 col-md-3">
+          <a href="https://www.mcdonalds.com.sg/" target="_blank">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/McDonald%27s_Golden_Arches.svg/640px-McDonald%27s_Golden_Arches.svg.png" alt="McDonald's Logo" class="img-fluid">
+          </a> <!-- Image from McDonald's -->
+        </div>
+
+        <!-- Partner 3 -->
+        <div class="col-6 col-md-3">
+          <a href="https://www.logitechg.com/" target="_blank">
+            <img src="https://cdn.freebiesupply.com/logos/large/2x/logitech-gaming-2-logo-png-transparent.png" alt="Logitech Logo" class="img-fluid">
+          </a> <!-- Image from Freebie Supply -->
+        </div>
+
+        <!-- Partner 4 -->
+        <div class="col-6 col-md-3">
+          <a href="https://www.alienware.com/" target="_blank">
+            <img src="https://c4.wallpaperflare.com/wallpaper/343/454/371/alienware-logo-alienware-logo-wallpaper-preview.jpg" alt="Alienware Logo" class="img-fluid">
+          </a> <!-- Image from Wallpaper Flare -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-dark text-center text-white py-3">
+    <div class="mb-2">
+      <a href="#" class="text-white mx-2">About</a>
+      <a href="#" class="text-white mx-2">Contact</a>
+      <a href="#" class="text-white mx-2">Terms</a>
+    </div>
+    <p>&copy; 2025 GameVerse. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== Bootstrap JS Bundle ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- ===== COUNTDOWN SCRIPT ===== -->
+  <script>
+    // Set tournament date & start date
+    const tournamentDate = new Date("2025-08-30T18:00:00").getTime();
+    const startDate = new Date().getTime();
+
+    // Function to update countdown every second
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = tournamentDate - now;
+
+      const countdownEl = document.getElementById("countdown");
+      const progressBar = document.getElementById("progress-bar");
+
+      // Tournament started
+      if (distance <= 0) {
+        countdownEl.innerHTML = "🎮 Tournament is LIVE!";
+        progressBar.style.width = "100%";
+        progressBar.classList.add("bg-success");
+        alert("🚨 The tournament is now live!");
+        clearInterval(timer);
+        return;
+      }
+
+      // Time calculations
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const mins = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const secs = Math.floor((distance % (1000 * 60)) / 1000);
+
+      // Update countdown text
+      countdownEl.innerHTML = `${days}d ${hours}h ${mins}m ${secs}s`;
+
+      // Update progress bar
+      const totalDuration = tournamentDate - startDate;
+      const elapsedTime = now - startDate;
+      const progress = (elapsedTime / totalDuration) * 100;
+      progressBar.style.width = `${progress.toFixed(2)}%`;
+    }
+
+    // Update countdown every second
+    const timer = setInterval(updateCountdown, 1000);
+    updateCountdown();
+  </script>
+</body>
+</html>

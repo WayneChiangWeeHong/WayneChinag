@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /> <!-- Sets character encoding to UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/> <!-- Makes page mobile-friendly -->
+  <title>Sign Up – GameVerse</title> <!-- Browser tab title -->
+  <link rel="stylesheet" href="style.css"> <!-- External CSS file for styling -->
+</head>
+<body>
+  
+  <!-- ===== Header Section ===== -->
+  <header>
+    <div class="logo">🎮 GameVerse</div> <!-- Site logo -->
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="info.html" class="text-white me-3">Info</a>
+    </nav>
+  </header>
+
+  <!-- ===== Sign-up Form Section ===== -->
+  <section class="form-section">
+    <h2>Create Your GameVerse Account</h2>
+    <form id="signupForm"> <!-- Sign-up form with an ID for JavaScript access -->
+      
+      <!-- Username input -->
+      <input type="text" id="username" placeholder="Username" required />
+      
+      <!-- Email input -->
+      <input type="email" id="email" placeholder="Email" required />
+      
+      <!-- Password input -->
+      <input type="password" id="password" placeholder="Password" required />
+      
+      <!-- Confirm password input -->
+      <input type="password" id="confirmPassword" placeholder="Confirm Password" required />
+      
+      <!-- Terms & conditions checkbox -->
+      <label>
+        <input type="checkbox" required /> I agree to the terms and conditions
+      </label>
+      
+      <!-- Submit button -->
+      <button type="submit">Sign Up</button>
+    </form>
+    
+    <!-- Message area for form validation feedback -->
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- ===== Footer Section ===== -->
+  <footer>
+    <p>&copy; 2025 GameVerse. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== JavaScript Functionality ===== -->
+  <script>
+    // Get references to form and message display area
+    const form = document.getElementById("signupForm");
+    const formMessage = document.getElementById("formMessage");
+
+    // Listen for form submission
+    form.addEventListener("submit", function (e) {
+      e.preventDefault(); // Prevents the form from refreshing the page
+
+      // Get and clean user input values
+      const username = document.getElementById("username").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+      const confirmPassword = document.getElementById("confirmPassword").value;
+
+      // Check if passwords match
+      if (password !== confirmPassword) {
+        formMessage.textContent = "❌ Passwords do not match.";
+        formMessage.style.color = "red";
+        return; // Stops the sign-up process if passwords are different
+      }
+
+      // Show success message
+      formMessage.textContent = "✅ Account created successfully!";
+      formMessage.style.color = "green";
+
+      // Save basic user info to localStorage
+      const userData = {
+        username: username,
+        email: email
+      };
+      localStorage.setItem("gameVerseUser", JSON.stringify(userData));
+
+      // Redirect to welcome page after 1.5 seconds
+      setTimeout(() => {
+        window.location.href = "welcome.html";
+      }, 1500);
+    });
+  </script>
+
+</body>
+</html>

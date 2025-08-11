@@ -1,0 +1,255 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #12122b;
+  color: #fff;
+}
+
+/* Header */
+header {
+  background-color: #1f1f3b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.btn,
+.btn-outline {
+  background: #ff3366;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.btn-outline {
+  background: none;
+  border: 2px solid #ff3366;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://source.unsplash.com/1600x900/?esports,gaming') no-repeat center center/cover;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+/* Features */
+.features {
+  padding: 60px 20px;
+  background: #1a1a30;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #29294d;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 20px;
+  background: #101020;
+  text-align: center;
+}
+
+.testimonial-container blockquote {
+  background: #202045;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+/* Form Section */
+.form-section {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #1f1f3b;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: none;
+  background: #2c2c4f;
+  color: white;
+}
+
+form label {
+  display: block;
+  margin: 10px 0;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #ff3366;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#formMessage {
+  color: #ff6699;
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1f1f3b;
+}
+/* General Styles */
+body {
+  background-color: #121212;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('https://source.unsplash.com/1600x900/?gaming,esports');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+/* Card Styling */
+.card {
+  border: none;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Countdown Section */
+#countdown {
+  color: #ff4444;
+  text-shadow: 1px 1px 3px black;
+}
+
+.progress-bar {
+  transition: width 0.4s ease;
+}
+
+/* Navbar Link Hover */
+header a.text-white:hover {
+  text-decoration: underline;
+  color: #ff4444 !important;
+}
+
+/* Footer Styling */
+footer a:hover {
+  text-decoration: underline;
+  color: #ff4444 !important;
+}
+
+/* Buttons */
+.btn-danger {
+  background-color: #ff4444;
+  border: none;
+}
+.btn-danger:hover {
+  background-color: #cc0000;
+}
+
+/* Responsive Padding */
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    padding: 4rem 0;
+  }
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header nav {
+    margin-top: 1rem;
+  }
+}
+body {
+  min-height: 100vh;
+  background-color: #121212;
+  color: white;
+}
+
+main {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+img {
+  max-height: 200px;
+  object-fit: cover;
+}
+
+ul {
+  padding-left: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+}
+#countdown {
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .progress {
+      height: 20px;
+      margin-top: 15px;
+    }
+    /* New style for the hero content box background */ 
+  
+.partners img {
+  max-height: 80px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.partners img:hover {
+  transform: scale(1.05);
+}
+
+    

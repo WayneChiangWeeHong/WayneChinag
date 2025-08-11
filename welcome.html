@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome to GameVerse!</title>
+  <link rel="stylesheet" href="welcome.css" />
+
+  <!-- Inline CSS styling -->
+  <style>
+    /* Page background, font, and text styling */
+    body {
+      background-color: #121212;
+      color: #f0f0f0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* Header and footer styling */
+    header, footer {
+      padding: 1rem;
+      background: #1a1a30;
+      color: #fff;
+    }
+
+    /* Main content container */
+    .container {
+      max-width: 600px;
+      margin: 4rem auto;
+      padding: 2rem;
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+
+    /* Avatar preview image styling (hidden by default) */
+    .avatar-preview {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+      display: none; /* Only shown if user has an avatar */
+    }
+
+    /* Button styling */
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin-top: 1.5rem;
+      background-color: #007bff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+    }
+
+    /* Button hover effect */
+    .btn:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <!-- Website Header -->
+  <header>
+    <h1>🎉 Welcome to GameVerse!</h1>
+  </header>
+
+  <!-- Main Welcome Content -->
+  <div class="container">
+    <!-- Avatar image with transparent pixel src to fix validation warning -->
+    <img id="avatarDisplay" class="avatar-preview" alt="Your Avatar" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" />
+    
+    <!-- Personalized welcome message -->
+    <h2 id="welcomeMessage">Hello, Gamer!</h2>
+    
+    <p>Thanks for signing up. Your adventure starts now.</p>
+
+    <!-- Additional user details will be inserted here via JavaScript -->
+    <div id="userDetails"></div>
+
+    <!-- Button to go back to homepage -->
+    <a href="index.html" class="btn">Explore GameVerse</a>
+  </div>
+
+  <!-- Website Footer -->
+  <footer>
+    <p>&copy; 2025 GameVerse. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript to display user information -->
+  <script>
+    // Retrieve saved user data from localStorage (set on signup page)
+    const userData = JSON.parse(localStorage.getItem("gameVerseUser")) || {};
+
+    // Get references to DOM elements
+    const welcomeMessage = document.getElementById("welcomeMessage");
+    const userDetails = document.getElementById("userDetails");
+    const avatarDisplay = document.getElementById("avatarDisplay");
+
+    // If username exists, update welcome message
+    if (userData.username) {
+      welcomeMessage.textContent = `Welcome, ${userData.username}!`;
+    }
+
+    // If user role exists, display it under user details
+    if (userData.role) {
+      const roleInfo = document.createElement("p");
+      roleInfo.textContent = `Your role: ${userData.role}`;
+      userDetails.appendChild(roleInfo);
+    }
+
+    // If user is a developer and has a favorite coding language, display it
+    if (userData.codingLang && userData.role === "developer") {
+      const langInfo = document.createElement("p");
+      langInfo.textContent = `Favourite Language: ${userData.codingLang}`;
+      userDetails.appendChild(langInfo);
+    }
+
+    // If avatar exists, set its image source and make it visible
+    if (userData.avatar) {
+      avatarDisplay.src = userData.avatar;
+      avatarDisplay.style.display = "block";
+    }
+  </script>
+</body>
+</html>
